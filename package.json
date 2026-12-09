@@ -1,0 +1,25 @@
+{
+  "name": "wechat-oa-ops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "微信公众号图文排版与发布准备工具链：Markdown -> 抗清洗内联 HTML、图片压缩与封面裁切、上传回填 mmbiz 链接、发文前 17 项自检",
+  "keywords": ["wechat", "微信公众号", "markdown", "排版", "公众号运营"],
+  "bin": {
+    "wechat-oa-ops": "./scripts/cli.mjs"
+  },
+  "scripts": {
+    "ops": "node scripts/cli.mjs",
+    "test": "node scripts/test.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "build": "node scripts/build.mjs",
+    "draft": "node scripts/draft.mjs",
+    "login": "node scripts/login.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.0.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

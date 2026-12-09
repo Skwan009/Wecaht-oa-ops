@@ -1,0 +1,22 @@
+# 本地个性化配置（仅提交 config.example.yaml）
+config.yaml
+
+# 本地登录会话、凭据、校准截图与浏览器 Profile（严禁入库）
+.wechat-profile/
+.calibration/
+
+# 运行时产物、数据根、下载素材与临时测试目录
+out/
+data/
+media/
+.test-tmp/
+*.log
+
+# 本地历史一次性探测脚本（不随开源发布）
+tools/probes/
+
+# 依赖与编译缓存
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

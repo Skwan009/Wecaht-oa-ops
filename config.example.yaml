@@ -1,0 +1,55 @@
+# 公众号运营策略与路径配置模板
+# 复制为 config.yaml 后按需修改；留空字段自动回落内置默认值或环境变量。
+
+# ── 路径配置（环境变量 WECHAT_OPS_DATA / WECHAT_OPS_MEDIA / PLAYWRIGHT_BROWSERS_PATH / WECHAT_OPS_HOME 优先）──
+paths:
+  dataRoot: ""          # 留空默认 <SKILL_ROOT>/data
+  mediaRoot: ""         # 留空默认 <SKILL_ROOT>/media
+  playwrightDir: ""     # 留空走 PLAYWRIGHT_BROWSERS_PATH 或 Playwright 默认缓存
+  accountsDir: ""       # 留空默认 ~/.wechat-ops（默认账号若存在本地 .wechat-profile 会自动兼容）
+
+# ── 篇幅与格式（硬规格，除非平台改规则否则别动）──
+spec:
+  titleMax: 32          # 微信公众号标题上限，64 字节
+  digestMax: 128        # 摘要上限
+  digestCut: 54         # 摘要留空时微信自动抓正文前 N 字，用来判定「机械截断」
+  long:
+    label: 长图文
+    minLen: 1000        # 去空白后的字数下限
+    maxLen: 1500
+    imageMin: 1
+    imageMax: 9
+  tute:
+    label: 贴图
+    minLen: 0
+    maxLen: 300
+    imageMin: 1
+    imageMax: 9
+
+# ── 归因纪律（同域满 6 篇才可归因，窗口 7 天）──
+attribution:
+  minSamples: 6
+  windowDays: 7
+
+# ── 选题排重的默认值 ──
+topic:
+  defaultCooldownDays: 2
+
+# ── 门 B 内容纪律 ──
+discipline:
+  banned:
+    - 震惊
+    - 重磅
+    - 全网
+    - 血本无归
+    - 速看
+    - 最后机会
+    - 速转
+    - 不转不是
+    - 转发领
+    - 集赞
+    - 点赞送
+    - 发朋友圈领
+    - 分享得
+    - 关注领取
+    - 转发抽奖
